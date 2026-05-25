@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Consultório de Psicologia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header>
+    <h1>Dra. Ana Lima</h1>
+    <p>Psicóloga Clínica — CRP 06/00000</p>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main>
+    <section class="hero">
+      <h2>Cuidar da sua saúde mental é um ato de coragem.</h2>
+      <p>Atendimentos presenciais e online. Agende sua consulta pelo chat.</p>
+    </section>
+
+    <section class="info">
+      <div class="card">
+        <h3>🕐 Horários</h3>
+        <p>Segunda a sexta<br/>8h às 18h</p>
+      </div>
+      <div class="card">
+        <h3>📍 Local</h3>
+        <p>Rua Exemplo, 100<br/>Campinas, SP</p>
+      </div>
+      <div class="card">
+        <h3>💻 Online</h3>
+        <p>Atendimento via<br/>Google Meet</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- CHAT FLUTUANTE -->
+  <button id="chatBtn" onclick="toggleChat()">💬</button>
+
+  <div id="chatBox">
+    <div id="chatHeader">
+      <span>Assistente Virtual</span>
+      <button onclick="toggleChat()">✕</button>
+    </div>
+    <div id="messages">
+      <div class="bot-msg">Olá! Posso te ajudar a agendar uma consulta ou tirar dúvidas. 😊</div>
+    </div>
+    <div id="inputArea">
+      <input type="text" id="userInput" placeholder="Digite sua mensagem..." 
+             onkeydown="if(event.key==='Enter') sendMessage()" />
+      <button onclick="sendMessage()">➤</button>
+    </div>
+  </div>
+
+  <script src="agent.js"></script>
+</body>
+</html>
